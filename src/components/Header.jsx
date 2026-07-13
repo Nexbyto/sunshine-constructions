@@ -10,7 +10,7 @@ export default function Header() {
         <img src={logo} alt="Sunshine Construction" />
 
         <div className="logo-text">
-          <h2>Sunshine Construction</h2>
+          <h2>Sunshine Constructions</h2>
           <span>Building Your Dream</span>
         </div>
         </HashLink>
